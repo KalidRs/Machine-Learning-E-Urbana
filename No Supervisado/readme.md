@@ -25,7 +25,7 @@ El análisis no supervisado busca patrones en datos sin etiquetas predefinidas. 
 - Minimiza la varianza intra-cluster y maximiza la distancia inter-cluster.
 
 ### Reducción de Dimensionalidad (PCA)
-- Transforma variables correlacionadas en componentes principales ortogonales.
+- Transforma variables correlacionadas en componentes principales.
 - Retiene la máxima varianza posible con menos dimensiones.
 - Facilita la visualización de datos multidimensionales.
 
@@ -39,7 +39,7 @@ El análisis no supervisado busca patrones en datos sin etiquetas predefinidas. 
 ### Pasos aplicados al dataset:
 1. **Limpieza de datos**:
    - Eliminación de registros con valores nulos.
-   - Normalización de datos con `StandardScaler`.
+   - Normalización de datos.
 
 2. **Selección de features**:
    - Variables numéricas relevantes: `potencia_watts`, `altura_metros`, `consumo.actual_watts`, `eficiencia.lumens_por_watt`, `eficiencia.horas_funcionamiento_total`, `eficiencia.vida_util_restante_pct`.
@@ -88,7 +88,7 @@ El análisis no supervisado busca patrones en datos sin etiquetas predefinidas. 
    - No se observan agrupamientos muy definidos, lo que sugiere que las variables no discriminan claramente entre estados.
 
 4. **Correlaciones destacadas**:
-   - `horas_funcionamiento_total` y `vida_util_restante_pct` están negativamente correlacionadas (r = -0.7).
+   - `horas_funcionamiento_total` y `vida_util_restante_pct` están negativamente correlacionadas.
 
 ---
 
@@ -101,7 +101,6 @@ El análisis no supervisado busca patrones en datos sin etiquetas predefinidas. 
 2. **Limitaciones**:
    - Baja separación entre clusters (Silhouette Score bajo).
    - Ausencia de etiquetas dificulta la validación con métricas supervisadas.
-
 
 
 **Impacto**: Esta fase reveló patrones ocultos en los datos y sentó las bases para un sistema de mantenimiento basado en comportamientos reales

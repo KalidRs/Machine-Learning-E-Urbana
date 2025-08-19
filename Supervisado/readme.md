@@ -38,7 +38,7 @@ Se aplicaron los siguientes comandos y pasos al dataset:
 - **Matriz de Confusión**  
   Muestra cómo el modelo clasifica cada estado y dónde ocurren los errores.
 
-- **Reducción de Dimensionalidad (PCA)**  
+- **Reducción de Dimensionalidad (PCA) (Análisis de Componentes Principales)**  
   Permite observar la distribución y agrupamiento de las luminarias según sus características principales.
 
 # Resultados Obtenidos
