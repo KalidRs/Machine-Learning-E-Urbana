@@ -1,0 +1,37 @@
+# Entorno virtual
+venv/
+.env/
+
+# Archivos de entorno
+.env
+*.env
+
+# Archivos de datos
+dataset_sample.csv
+luminarias_clusters.csv
+luminarias_clusters.json
+
+# Archivos generados por Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de Jupyter Notebook
+.ipynb_checkpoints/
+
+# Configuraciones de IDE
+.idea/
+.vscode/
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+*~
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de compilación
+*.pyc
